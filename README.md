@@ -1,6 +1,6 @@
 # Internship Search Agent
 
-An agentic pipeline that systematically discovers, evaluates, and logs
+An agentic pipeline that discovers, evaluates, and logs
 internship opportunities in Switzerland. Gemini (with Google Search grounding)
 handles discovery; Claude handles fit assessment and CV recommendation.
 
